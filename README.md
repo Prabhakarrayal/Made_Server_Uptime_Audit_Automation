@@ -84,7 +84,7 @@ The automation was designed with the following goals:
                          servers.txt
                               │
                               ▼
-                     uptime_audit.py
+              uptime_audit.py / uptime_audit.sh
                               │
                 ┌─────────────┼─────────────┐
                 │             │             │
