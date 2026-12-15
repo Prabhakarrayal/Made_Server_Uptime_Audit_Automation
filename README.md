@@ -81,7 +81,7 @@ The automation was designed with the following goals:
                          /opt/uptime
                               │
                               │
-                     vincentio_servers.txt
+                         servers.txt
                               │
                               ▼
                      uptime_audit.py
@@ -160,7 +160,7 @@ server_uptimes.log
 The server inventory is stored in:
 
 ```text
-vincentio_servers.txt
+ servers.txt
 ```
 
 Format:
@@ -172,8 +172,8 @@ name,username,ip,password
 Example:
 
 ```text
-BHEEMAIAH1,ubuntu,10.121.220.21,<password>
-BHEEMAIAH2,ubuntu,10.121.220.22,<password>
+ XSERVER1,ubuntu,10.121.220.21,<password>
+ XSERVER2,ubuntu,10.121.220.22,<password>
 ```
 
 > **Security note:** The example above uses `<password>` intentionally. Real passwords should never be committed to a public GitHub repository.
@@ -501,7 +501,7 @@ Example:
 Audit Run: 19-08-2026 16:05:03
 ========================================
 
-[SERVER - BHEEMAIAH1 ]: 10.121.220.21
+[SERVER -  XSERVER1 ]: 10.121.220.21
     └─ [ UPTIME: OK ] : 10:35:05 up 178 days, 17:31, 2 users, load average: 4.54, 6.31, 6.27
     └─ [ DISK: 18%(good) ] [ RAM: 71%(good) ] [ LOAD: 4.54(good) ] [ TEMP: 41(good) ]
 ```
@@ -668,12 +668,12 @@ The current implementation supports password-based SSH because that matches the 
 However, storing passwords in:
 
 ```text
-vincentio_servers.txt
+ servers.txt
 ```
 
-is not ideal for a public repository.
+is not ideal for a public repository so here it does't contain any orignal password sheet.
 
-### Never commit:
+### CAUTION FOR GIT HUB FOR YOU (Never commit):
 
 ```text
 real_passwords
@@ -696,10 +696,10 @@ for production deployments.
 A safe repository can contain an example file such as:
 
 ```text
-vincentio_servers.example.txt
+ servers.example.txt
 ```
 
-with placeholder credentials.
+with placeholder credentials. has been used to this repo if password attached.
 
 ---
 
@@ -778,7 +778,7 @@ For this project, Bash is a natural fit because the original task itself is a Li
 
 ---
 
-## Current Workflow
+## Current Workflow of the automation
 
 ```text
 1. Read server inventory
@@ -796,7 +796,7 @@ For this project, Bash is a natural fit because the original task itself is a Li
 
 ---
 
-## Suggested Repository Structure
+## Suggested Repository Structure if you use it as yours
 
 ```text
 server-uptime-audit/
@@ -804,17 +804,17 @@ server-uptime-audit/
 ├── README.md
 ├── uptime_audit.sh
 ├── uptime_audit.py
-├── vincentio_servers.example.txt
+├──  servers.example.txt
 ├── .gitignore
 │
 └── logs/
     └── .gitkeep
 ```
 
-The real:
+**<ins>The real:</ins>**
 
 ```text
-vincentio_servers.txt
+ servers.txt
 server_uptimes.log
 ```
 
