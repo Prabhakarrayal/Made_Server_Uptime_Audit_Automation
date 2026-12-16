@@ -15,15 +15,15 @@ In such cases, the script cannot retrieve those optional metrics and therefore r
 Audit Run: 22-08-2026 10:30:15
 ========================================
 
-[SERVER - WEB-NODE-A ]: 192.0.2.101
+[SERVER - XSERVER1 ]: 192.0.2.101
     └─ [ UPTIME: OK ] : 10:30:15 up 94 days, 08:42, 2 users, load average: 1.42, 1.18, 1.07
     └─ [ DISK: 38%(good) ] [ RAM: 54%(good) ] [ LOAD: 1.42(good) ] [ TEMP: 39(good) ]
 
-[SERVER - WEB-NODE-B ]: 192.0.2.117
+[SERVER - XSERVER2 ]: 192.0.2.117
     └─ [ UPTIME: OK ] : 10:30:17 up 143 days, 11:26, 1 user, load average: 2.31, 2.08, 1.95
     └─ [ DISK: 62%(good) ] [ RAM: 67%(good) ] [ LOAD: 2.31(good) ] [ TEMP: 44(good) ]
 
-[SERVER - APP-SRV-01 ]: 198.51.100.42
+[SERVER - XSERVER3 ]: 198.51.100.42
     └─ [ UPTIME: OK ] : 10:30:20 up 61 days, 04:19, 3 users, load average: 5.72, 5.21, 4.98
     └─ [ DISK: 74%(good) ] [ RAM: 78%(good) ] [ LOAD: 5.72(high) ] [ TEMP: 48(good) ]
 
